@@ -396,3 +396,11 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+/Assets.zip
+/Assets.zip.fingerprint
+/Assets.zip.roles
+/Assets.zip.stamps
+/1.7/Assets.zip
+/1.7/Assets.zip.fingerprint
+/1.7/Assets.zip.roles
+/1.7/Assets.zip.stamps
