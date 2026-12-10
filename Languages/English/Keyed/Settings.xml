@@ -190,4 +190,17 @@
   <SettingForeverYoungActive>'ForeverYoung' IS active!</SettingForeverYoungActive>
   <SettingForeverYoungNotActive>'ForeverYoung' NOT active!</SettingForeverYoungNotActive>
 	<SettingResetSingle>Reset</SettingResetSingle>
+
+  <SettingNappyBridgeTab>Nappy Bridge</SettingNappyBridgeTab>
+  <SettingNappyBridgeDescription>Compatibility behavior for Zealous Innocence and The Children Need To Poo! Features that use The Children Need To Poo! are active only when that mod is loaded.</SettingNappyBridgeDescription>
+  <SettingNappyBridgeEarlyToilet>Offer toilet trips earlier</SettingNappyBridgeEarlyToilet>
+  <SettingNappyBridgeEarlyToiletHelp>Offer caregivers a toilet trip before ZI's bladder-control failure point.</SettingNappyBridgeEarlyToiletHelp>
+  <SettingNappyBridgeHoldIt>Hold it on the way to the toilet</SettingNappyBridgeHoldIt>
+  <SettingNappyBridgeHoldItHelp>Prevent an accident while a baby or toddler is carried or being taken to the toilet by a caregiver.</SettingNappyBridgeHoldItHelp>
+  <SettingNappyBridgeAccidentEffects>Apply accident effects</SettingNappyBridgeAccidentEffects>
+  <SettingNappyBridgeAccidentEffectsHelp>Apply The Children Need To Poo!'s hygiene, embarrassment and witness effects to accidents without its nappy.</SettingNappyBridgeAccidentEffectsHelp>
+  <SettingNappyBridgeNoClothingDamage>Prevent clothing damage from accidents</SettingNappyBridgeNoClothingDamage>
+  <SettingNappyBridgeNoClothingDamageHelp>Prevent Zealous Innocence accidents from damaging worn clothing.</SettingNappyBridgeNoClothingDamageHelp>
+  <SettingNappyBridgeNoClothingDamageEveryone>Apply to everyone</SettingNappyBridgeNoClothingDamageEveryone>
+  <SettingNappyBridgeNoClothingDamageEveryoneHelp>Apply the clothing protection to all pawns. When disabled, it applies only to babies and toddlers.</SettingNappyBridgeNoClothingDamageEveryoneHelp>
 </LanguageData>

@@ -190,4 +190,17 @@
   <SettingForeverYoungActive>“ForeverYoung”已启用！</SettingForeverYoungActive>
   <SettingForeverYoungNotActive>“ForeverYoung”未启用！</SettingForeverYoungNotActive>
 	<SettingResetSingle>重置</SettingResetSingle>
+
+  <SettingNappyBridgeTab>尿布兼容</SettingNappyBridgeTab>
+  <SettingNappyBridgeDescription>Zealous Innocence 与 The Children Need To Poo! 的兼容功能。依赖 The Children Need To Poo! 的功能仅在该模组已加载时启用。</SettingNappyBridgeDescription>
+  <SettingNappyBridgeEarlyToilet>提前安排如厕</SettingNappyBridgeEarlyToilet>
+  <SettingNappyBridgeEarlyToiletHelp>在 ZI 膀胱控制失效前，提前允许照护者带幼儿如厕。</SettingNappyBridgeEarlyToiletHelp>
+  <SettingNappyBridgeHoldIt>前往厕所途中憋住</SettingNappyBridgeHoldIt>
+  <SettingNappyBridgeHoldItHelp>婴儿或幼儿被抱起或由照护者带去厕所时，阻止其发生意外。</SettingNappyBridgeHoldItHelp>
+  <SettingNappyBridgeAccidentEffects>应用意外效果</SettingNappyBridgeAccidentEffects>
+  <SettingNappyBridgeAccidentEffectsHelp>没有穿着其尿布而发生意外时，应用 The Children Need To Poo! 的卫生、羞耻和目击者效果。</SettingNappyBridgeAccidentEffectsHelp>
+  <SettingNappyBridgeNoClothingDamage>意外时保护衣物</SettingNappyBridgeNoClothingDamage>
+  <SettingNappyBridgeNoClothingDamageHelp>防止 Zealous Innocence 的意外损坏穿着的衣物。</SettingNappyBridgeNoClothingDamageHelp>
+  <SettingNappyBridgeNoClothingDamageEveryone>应用于所有角色</SettingNappyBridgeNoClothingDamageEveryone>
+  <SettingNappyBridgeNoClothingDamageEveryoneHelp>对所有角色启用衣物保护。关闭时，仅对婴儿和幼儿生效。</SettingNappyBridgeNoClothingDamageEveryoneHelp>
 </LanguageData>

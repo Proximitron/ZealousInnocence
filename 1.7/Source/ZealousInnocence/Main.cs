@@ -395,6 +395,7 @@ namespace ZealousInnocence
                     info: "Precept_Role.RequirementsMet"
                 );
             }
+            NappyBridgeIntegration.Initialize(harmony, settings);
             Log.Message($"[ZI]ZealousInnocence executed {PostfixCount+PrefixCount+PrefixGenericCount} harmony patches. {PrefixCount} Prefix, {PostfixCount} Postfix, {PrefixGenericCount} Prefix Generics. Startup completed.");
         }
         private void Patch_FailOnChildLearningConditions_ForAllJobDrivers()

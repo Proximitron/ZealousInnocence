@@ -38,6 +38,12 @@ namespace ZealousInnocence
         public float needDiapers = 0.45f;
         public float needPullUp = 0.6f;
 
+        public bool nappyBridgeEarlyToiletTrips = true;
+        public bool nappyBridgeAccidentEffects = true;
+        public bool nappyBridgeHoldItOnTheWay = true;
+        public bool nappyBridgeNoClothingDamage = true;
+        public bool nappyBridgeNoClothingDamageEveryone = true;
+
         public Color solingColor = new Color(0.6f, 0.3f, 0.0f);
         public Color wettingColor = Color.yellow;
 
@@ -140,6 +146,12 @@ namespace ZealousInnocence
             Scribe_Values.Look(ref generalNighttimeControlFactor, "generalNighttimeControlFactor", 1.0f);
             Scribe_Values.Look(ref needDiapers, "needDiapers", 0.45f);
             Scribe_Values.Look(ref needPullUp, "needPullUp", 0.6f);
+
+            Scribe_Values.Look(ref nappyBridgeEarlyToiletTrips, "nappyBridgeEarlyToiletTrips", true);
+            Scribe_Values.Look(ref nappyBridgeAccidentEffects, "nappyBridgeAccidentEffects", true);
+            Scribe_Values.Look(ref nappyBridgeHoldItOnTheWay, "nappyBridgeHoldItOnTheWay", true);
+            Scribe_Values.Look(ref nappyBridgeNoClothingDamage, "nappyBridgeNoClothingDamage", true);
+            Scribe_Values.Look(ref nappyBridgeNoClothingDamageEveryone, "nappyBridgeNoClothingDamageEveryone", true);
 
             Scribe_Values.Look(ref useBedPan, "useBedPan", false);
             Scribe_Values.Look(ref useBedPanIfDiaperEquipped, "useBedPanIfDiaperEquipped", false);
@@ -245,6 +257,11 @@ namespace ZealousInnocence
                     this.tab = 3;
                     base.Write();
                 }, this.tab == 3),
+                new TabRecord("SettingNappyBridgeTab".Translate(), delegate()
+                {
+                    this.tab = 4;
+                    base.Write();
+                }, this.tab == 4),
             };
             TabDrawer.DrawTabs<TabRecord>(baseRect, tabs, 200f);
             if (this.tab == 0)
@@ -262,6 +279,10 @@ namespace ZealousInnocence
             else if (this.tab == 3)
             {
                 this.DebuggingTab(canvas.ContractedBy(10f));
+            }
+            else if (this.tab == 4)
+            {
+                this.DoNappyBridgeTab(canvas.ContractedBy(10f));
             }
         }
         public void DoMainTab(Rect canvas)
@@ -334,6 +355,21 @@ namespace ZealousInnocence
             list.GapLine(gabSize);
             list.Label("SettingBladderRelieveAmount".Translate() + $": {Math.Round(bladderRelieveAmount * 100)}%", tooltip: "SettingBladderRelieveAmountHelp".Translate(NamedArgumentUtility.Named("20", "CHANCE")));
             bladderRelieveAmount = list.Slider(bladderRelieveAmount, 0.05f, 1f);
+            list.End();
+        }
+        public void DoNappyBridgeTab(Rect canvas)
+        {
+            list = new Listing_Standard();
+            list.Begin(canvas);
+            list.GapLine(gabSize);
+            list.Label("SettingNappyBridgeDescription".Translate());
+            list.GapLine(gabSize);
+            list.CheckboxLabeled("SettingNappyBridgeEarlyToilet".Translate(), ref nappyBridgeEarlyToiletTrips, "SettingNappyBridgeEarlyToiletHelp".Translate());
+            list.CheckboxLabeled("SettingNappyBridgeHoldIt".Translate(), ref nappyBridgeHoldItOnTheWay, "SettingNappyBridgeHoldItHelp".Translate());
+            list.CheckboxLabeled("SettingNappyBridgeAccidentEffects".Translate(), ref nappyBridgeAccidentEffects, "SettingNappyBridgeAccidentEffectsHelp".Translate());
+            list.CheckboxLabeled("SettingNappyBridgeNoClothingDamage".Translate(), ref nappyBridgeNoClothingDamage, "SettingNappyBridgeNoClothingDamageHelp".Translate());
+            if (nappyBridgeNoClothingDamage)
+                list.CheckboxLabeled("SettingNappyBridgeNoClothingDamageEveryone".Translate(), ref nappyBridgeNoClothingDamageEveryone, "SettingNappyBridgeNoClothingDamageEveryoneHelp".Translate());
             list.End();
         }
         public void DoRegression(Rect inRect)
